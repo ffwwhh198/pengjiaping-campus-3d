@@ -1,6 +1,8 @@
 # 彭家坪校园漫游
 
-[**电脑浏览器直接试玩**](https://weihao-fang.github.io/pengjiaping-campus-3d/) · [下载游戏与宣传片](https://github.com/weihao-fang/pengjiaping-campus-3d/releases/latest)
+[**电脑浏览器直接试玩**](https://weihao-fang.github.io/pengjiaping-campus-3d/)　·　[看 32 秒宣传片](https://weihao-fang.github.io/pengjiaping-campus-3d/trailer/)　·　[下载离线版](https://github.com/weihao-fang/pengjiaping-campus-3d/releases/download/v1.0.0/pengjiaping-play.zip)　·　[发布文案](docs/发布文案.md)
+
+[![彭家坪校园漫游 · 点击播放宣传片](docs/cover.jpg)](https://weihao-fang.github.io/pengjiaping-campus-3d/trailer/)
 
 下课了，从兰州理工大学彭家坪校区西门出发。骑车穿过银杏林，进问鼎堂坐一趟电梯，再去宜海看日落。也可以换上滑板，去田径场找阿杰打场擂台。
 
@@ -8,7 +10,11 @@
 
 基于 Vite、React、TypeScript 和 Three.js。校园地图保留了校门、问鼎堂室内和电梯、银杏林、宜海、宿舍区与运动场。源码和网页都使用内置学生。
 
-## 启动
+## 下载和分享
+
+在 [GitHub Releases](https://github.com/weihao-fang/pengjiaping-campus-3d/releases/latest) 下载 `pengjiaping-play.zip`，全部解压，使用 Chrome 或 Edge 打开 `彭家坪校园漫游.html`。无需安装 Node.js，可以离线漫游。发布页还提供 [1080p 宣传片](https://github.com/weihao-fang/pengjiaping-campus-3d/releases/download/v1.0.0/pengjiaping-trailer.mp4)、[封面](docs/cover.jpg)和源码压缩包。
+
+## 从源码启动
 
 建议使用 Node.js 22，按锁文件安装依赖 `npm ci`。开发时运行 `npm run dev`，在浏览器中打开终端给出的本机地址。检查和试玩生产版可用以下命令。
 
