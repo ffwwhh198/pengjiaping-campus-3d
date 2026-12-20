@@ -1,0 +1,15 @@
+node_modules/
+dist/
+*.tsbuildinfo
+*.log
+.env*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.release-work/
+宣传包/
+public/models/
+public/textures/faces/*
+!public/textures/faces/students.png
+!public/textures/faces/faces.json
